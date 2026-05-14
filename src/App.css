@@ -1,0 +1,16 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav{
+  width: 100%;
+  padding: 10px;
+}
+nav img{
+  width: 70px;
+}
+hr{
+  height: 5px;
+  background-color: teal;
+}
